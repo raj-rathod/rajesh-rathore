@@ -76,11 +76,10 @@
                         Rathore
                     </span></h1>
                 <p class="text-light mt-3 m-0 text-center">
-                    Senior Software Engineer with 5+ years of experience architecting, scaling, and deploying high-performance distributed systems, enterprise SaaS platforms, and modern web applications.
-
-                    My expertise spans the entire development lifecycle—from system design and microservices orchestration to optimizing frontend performance at scale. I specialize in building resilient, low-latency architectures using Java Spring Boot, Node.js, and Angular, ensuring systems are observable, fault-tolerant, and built to handle high throughput.
-
-
+                    Software engineer focused on designing and building reliable, user-friendly digital products.
+                    I enjoy working across the development lifecycle, from shaping system architecture to creating
+                    thoughtful web experiences. My work emphasizes clean, maintainable code, performance, and
+                    practical solutions to real-world problems.
                 </p>
                       
             </div>
@@ -111,69 +110,100 @@
             </div>
         </div>
     </div>
-    <section class="container experience-section">
-        <h3 class="text-uppercase text-center">Work experience</h3>
-        <div class="row">
-            <div class="col-md-6 col-sm-5">
-                <img class="img-fluid col-lg-9" src="assets/images/developer.gif" alt="Rajesh Rathore">
-            </div>
-            <div class="col-md-6 col-sm-7 experience-card" id="workexperience">
-
-            </div>
+    <section class="container experience-section" aria-labelledby="experience-title">
+        <div class="experience-heading">
+            <span class="experience-eyebrow">Career journey</span>
+            <h3 class="text-uppercase" id="experience-title">Work experience</h3>
+            <span class="experience-heading-line" aria-hidden="true"></span>
         </div>
-        <h3 class="text-uppercase text-center my-lg-4 my-3">Projects</h3>
-        <div class="row experience-card" id="projects">
+        <div class="row experience-layout">
+            <div class="col-lg-4 experience-art-column">
+                <div class="experience-art">
+                    <span class="experience-art-orbit experience-art-orbit-one" aria-hidden="true"></span>
+                    <span class="experience-art-orbit experience-art-orbit-two" aria-hidden="true"></span>
+                    <img src="assets/images/developer.gif" alt="" aria-hidden="true">
+                    <span class="experience-art-caption">Building what's next</span>
+                </div>
+            </div>
+            <div class="col-lg-8 experience-card" id="workexperience"></div>
+        </div>
+        <div class="projects-heading">
+            <span class="experience-eyebrow">Selected work</span>
+            <h3 class="text-uppercase" id="projects-title">Projects</h3>
+            <span class="experience-heading-line" aria-hidden="true"></span>
+        </div>
+        <div class="row projects-grid" id="projects" aria-labelledby="projects-title">
         </div>
 
         <div class="d-flex justify-content-center mt-3">
-            <div class="btn-hover color-8 text-uppercase" onclick="moreProjects()">
+            <button class="btn-hover color-8 text-uppercase projects-more-button" type="button" onclick="moreProjects()">
                 More Projects
-            </div>
+            </button>
         </div>
 
     </section>
 
-    <section class="github-stats">
+    <section class="github-stats" aria-labelledby="github-stats-title">
         <section class="github-stats-section">
             <div class="container">
-                <h3 class="text-center text-uppercase text-light">Github Stats</h3>
-
-                <div class="row mt-4">
-                    <div class="col-sm-4 mb-2">
-                        <img class="img-fluid "
-                            src="https://github-readme-streak-stats.herokuapp.com/?user=raj-rathod&theme=tokyonight&hide_border=true"
-                            alt="Rajesh Rathore" />
-                        <img class="img-fluid mt-3"
-                            src="https://github-readme-stats-git-masterrstaa-rickstaa.vercel.app/api?username=raj-rathod&show_icons=true&hide_border=true&&count_private=true&include_all_commits=true&theme=tokyonight"
-                            alt="Rajesh Rathore" />
-
-                    </div>
-                    <div class="col-sm-5 mb-2">
-                        <img class="img-fluid rounded" src="assets/images/coding.gif" alt="Rajesh Rathore">
-                    </div>
-                    <div class="col-sm-3 mb-2 px-md-0">
-                        <img class="img-fluid"
-                            src="https://github-readme-stats-git-masterrstaa-rickstaa.vercel.app/api/top-langs/?username=raj-rathod&layout=compact&theme=tokyonight&hide_border=true"
-                            alt="Rajesh Rathore" />
-                    </div>
+                <div class="github-stats-heading">
+                    <span class="github-stats-eyebrow">A little more about my work</span>
+                    <h3 class="text-uppercase" id="github-stats-title">GitHub activity</h3>
+                    <p>Code, consistency, and the tools I enjoy building with.</p>
                 </div>
 
-                <div class="d-none d-md-flex justify-content-center mt-5">
-                    <figure><embed
-                            src="https://wakatime.com/share/@raj_rathore/19f0662a-48f5-4ec0-a8bd-f67907eb9711.svg"></embed>
-                    </figure>
+                <div class="row github-stats-grid">
+                    <div class="col-12 col-lg-6">
+                        <div class="github-stat-card github-stat-card-streak">
+                            <span class="github-stat-label">Contribution streak</span>
+                            <img class="github-stat-image"
+                            src="https://github-readme-streak-stats.herokuapp.com/?user=raj-rathod&theme=tokyonight&hide_border=true"
+                            alt="Rajesh Rathore" />
+                        </div>
+                    </div>
+                    <div class="col-12 col-lg-6">
+                        <div class="github-stat-card github-stat-card-overview">
+                            <span class="github-stat-label">GitHub overview</span>
+                            <img class="github-stat-image"
+                            src="https://github-stats-extended.vercel.app/api?username=raj-rathod&show_icons=true&hide_border=true&include_all_commits=true&theme=tokyonight"
+                            alt="Rajesh Rathore" />
+                        </div>
+                    </div>
+                    <div class="col-12 col-lg-6">
+                        <div class="github-stat-card github-stat-card-contributions">
+                            <span class="github-stat-label">Daily contributions</span>
+                            <div class="github-contribution-chart-wrap" role="region" aria-label="Daily GitHub contribution graph" tabindex="0">
+                                <img class="github-contribution-chart"
+                                    src="https://ghchart.rshah.org/40c463/raj-rathod"
+                                    alt="GitHub daily contribution graph for raj-rathod" />
+                            </div>
+                            <span class="github-contribution-caption">Each tile represents a day of public activity.</span>
+                        </div>
+                    </div>
+                    <div class="col-12 col-lg-6">
+                        <div class="github-stat-card github-stat-card-languages">
+                            <span class="github-stat-label">Top languages</span>
+                            <img class="github-stat-image github-languages-image"
+                                src="https://github-readme-stats.vercel.app/api/top-langs/?username=raj-rathod&layout=compact&langs_count=8&theme=tokyonight&hide_border=true"
+                                alt="Top Programming Languages" />
+                        </div>
+                    </div>
                 </div>
             </div>
         </section>
     </section>
-    <section class="container mt-md-5 mt-4">
-        <h3 class="text-center text-uppercase">Blogs</h3>
-        <h6 class="text-center"> Dive into the world of technology and development with my latest blog posts! <br> Whether you're a seasoned developer or just getting started, you'll find insightful content on a wide range of topics.</h6>
-        <div class="row my-4" id="blogSection"></div>
-        <div class="d-flex justify-content-center mt-3">
-            <div class="btn-hover color-1 text-uppercase" onclick="moreBlogs()">
+    <section class="container blogs-section" aria-labelledby="blogs-title">
+        <div class="blogs-heading">
+            <span class="experience-eyebrow">Ideas &amp; insights</span>
+            <h3 class="text-uppercase" id="blogs-title">Latest blogs</h3>
+            <span class="experience-heading-line" aria-hidden="true"></span>
+            <p>Dive into my latest thoughts on technology and development.</p>
+        </div>
+        <div class="row blogs-grid" id="blogSection"></div>
+        <div class="d-flex justify-content-center mt-4">
+            <button class="btn-hover color-1 text-uppercase blogs-more-button" type="button" onclick="moreBlogs()">
                 More Blogs
-            </div>
+            </button>
         </div>
     </section>
 

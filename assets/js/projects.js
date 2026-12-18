@@ -32,31 +32,39 @@ const projects = [
 
 const setProjectData = () => {
     const projectsElements = document.getElementById('projects');
-    let projecthtml = ''
-    projects.forEach((project) => {
-        let tags = '';
-        project.tags.forEach((tag) =>{
-            tags += ` <div class="skill-badge me-md-3 me-2 mb-md-3 mb-2 rounded-pill">
-            ${tag}
-        </div>`
-        })
-         projecthtml += `<div class="col-sm-4 mb-3">
-         <div class="card experience-card-container h-100">
-             <img src="${project.image}" class="card-img-top" alt="${project.title}">
-             <div class="card-body">
-                 <h5 class="card-title">
-                     <a href="${project.url}" target="new">${project.title}</a>
-                 </h5>
-                 <h6 class="card-subtitle mb-2 text-muted">${project.startDate} - ${project.endDate}</h6>
-                 <p class="card-text">${project.description}</p>
-                 <div class="d-flex flex-wrap">
-                    ${tags}
-                 </div>
-             </div>
-         </div>
-     </div>`
-    });
-    projectsElements.innerHTML = projecthtml;
+    projectsElements.innerHTML = projects.map((project, index) => {
+        const tags = project.tags.map((tag) =>
+            `<span class="project-tag">${tag}</span>`
+        ).join('');
+        const inProgress = project.endDate === 'Inprogress';
+
+        return `
+            <article class="col-12 col-md-6 col-lg-4 project-column">
+                <div class="project-card">
+                    <a class="project-image-link" href="${project.url}" target="_blank" rel="noopener noreferrer" aria-label="View ${project.title}">
+                        <img src="${project.image}" class="project-image" alt="${project.title}">
+                        <span class="project-image-action" aria-hidden="true">View project ↗</span>
+                    </a>
+                    <div class="project-card-body">
+                        <div class="project-card-meta">
+                            <span class="project-number">${String(index + 1).padStart(2, '0')}</span>
+                            ${inProgress ? '<span class="project-status"><span aria-hidden="true"></span> In progress</span>' : ''}
+                        </div>
+                        <h4 class="project-title">
+                            <a href="${project.url}" target="_blank" rel="noopener noreferrer">
+                                ${project.title}<span aria-hidden="true"> ↗</span>
+                            </a>
+                        </h4>
+                        <p class="project-dates">${project.startDate} <span aria-hidden="true">—</span> ${project.endDate}</p>
+                        <p class="project-description">${project.description}</p>
+                        <div class="project-tags" aria-label="Project technologies">
+                            ${tags}
+                        </div>
+                    </div>
+                </div>
+            </article>
+        `;
+    }).join('');
 }
 
 setProjectData();
