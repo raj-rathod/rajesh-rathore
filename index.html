@@ -66,50 +66,105 @@
 
 <body>
 
-    <div class="top-section">
+    <section class="top-section" aria-labelledby="hero-title">
         <div class="header-section">
-            <canvas id="background-canvas"></canvas>
+            <canvas id="background-canvas" aria-hidden="true"></canvas>
         </div>
         <div class="overlay-section">
-            <div class="col-md-7 col-10">
-                <h1 class="text-light text-uppercase text-center"> Hi there, I'm <span class="name-text fw-bold">Rajesh
-                        Rathore
-                    </span></h1>
-                <p class="text-light mt-3 m-0 text-center">
-                    Software engineer focused on designing and building reliable, user-friendly digital products.
-                    I enjoy working across the development lifecycle, from shaping system architecture to creating
-                    thoughtful web experiences. My work emphasizes clean, maintainable code, performance, and
-                    practical solutions to real-world problems.
-                </p>
-                      
+            <div class="hero-inner">
+                <div class="hero-copy">
+                    <span class="hero-kicker"><span class="hero-status-dot"></span> Full-stack developer</span>
+                    <h1 id="hero-title">
+                        Hi, I'm <span class="name-text">Rajesh Rathore</span>
+                    </h1>
+                    <p class="hero-headline">I build digital experiences from <span>front to back.</span></p>
+                    <p class="hero-description">
+                        I turn thoughtful ideas into polished, reliable web applications—bringing together
+                        intuitive interfaces, solid engineering, and the details that make a product feel right.
+                    </p>
+                    <div class="hero-actions">
+                        <a class="hero-button hero-button-primary" href="#projects">
+                            Explore my work <span aria-hidden="true">↗</span>
+                        </a>
+                        <a class="hero-button hero-button-secondary" href="#workexperience">My experience</a>
+                    </div>
+                    <div class="hero-specialties" aria-label="Full-stack specialties">
+                        <span>Frontend</span>
+                        <span class="hero-specialty-divider" aria-hidden="true"></span>
+                        <span>Backend</span>
+                        <span class="hero-specialty-divider" aria-hidden="true"></span>
+                        <span>Product-minded</span>
+                    </div>
+                </div>
+                <div class="hero-portrait" aria-label="Portrait of Rajesh Rathore">
+                    <span class="portrait-orbit portrait-orbit-one" aria-hidden="true"></span>
+                    <span class="portrait-orbit portrait-orbit-two" aria-hidden="true"></span>
+                    <span class="portrait-glow" aria-hidden="true"></span>
+                    <div class="portrait-frame">
+                        <img src="assets/images/rajesh.jpg" alt="Rajesh Rathore, full-stack developer">
+                    </div>
+                    <div class="portrait-note portrait-note-top" aria-hidden="true">
+                        <span class="portrait-note-icon">&lt;/&gt;</span>
+                        <span>Building with purpose</span>
+                    </div>
+                    <div class="portrait-note portrait-note-bottom" aria-hidden="true">
+                        <span class="portrait-note-pulse"></span>
+                        <span>Ideas into impact</span>
+                    </div>
+                </div>
             </div>
         </div>
-    </div>
-    <div class="skill-section container">
-        <div class="skill-card col-lg-9 col-11 p-md-4 p-3">
-            <h3 class="text-center text-uppercase">Skills</h3>
-            <div class="row mt-md-4 mt-2">
-                <div class="col-md-6 col-12 mb-lg-3 mb-2">
-                    <h5>Languages</h5>
-                    <div id="languageSkill"></div>
-                </div>
-                <div class="col-md-6 col-12">
-                    <h5>Frameworks and libraries</h5>
-                    <div id="frameworkSkill"></div>
-                </div>
-            </div>
-            <div class="row mt-lg-4 mt-2">
-                <div class="col-md-6 col-12 mb-lg-3 mb-2">
-                    <h5> Development tools</h5>
-                    <div id="developmentToolSkill"></div>
-                </div>
-                <div class="col-md-6 col-12">
-                    <h5>Database</h5>
-                    <div id="databaseSkill"></div>
-                </div>
-            </div>
+    </section>
+    <section class="skill-section container" aria-labelledby="skills-title">
+        <div class="skills-heading">
+            <span class="experience-eyebrow">What I work with</span>
+            <h2 id="skills-title">My toolkit</h2>
+            <p>Tools and technologies I use to turn ideas into dependable products.</p>
         </div>
-    </div>
+        <div class="skills-grid">
+            <article class="skill-card">
+                <div class="skill-card-heading">
+                    <span class="skill-card-index">01</span>
+                    <div>
+                        <h3>Languages</h3>
+                        <p>The building blocks</p>
+                    </div>
+                </div>
+                <div class="skill-badges" id="languageSkill" aria-label="Programming languages"></div>
+            </article>
+            <article class="skill-card">
+                <div class="skill-card-heading">
+                    <span class="skill-card-index">02</span>
+                    <div>
+                        <h3>Frameworks &amp; libraries</h3>
+                        <p>From interface to server</p>
+                    </div>
+                </div>
+                <div class="skill-badges" id="frameworkSkill" aria-label="Frameworks and libraries"></div>
+            </article>
+            <article class="skill-card skill-card-tools">
+                <div class="skill-card-heading">
+                    <span class="skill-card-index">03</span>
+                    <div>
+                        <h3>Development tools</h3>
+                        <p>Build, ship, and collaborate</p>
+                    </div>
+                </div>
+                <div class="skill-badges" id="developmentToolSkill" aria-label="Development tools"></div>
+            </article>
+            <article class="skill-card">
+                <div class="skill-card-heading">
+                    <span class="skill-card-index">04</span>
+                    <div>
+                        <h3>Databases</h3>
+                        <p>Data that powers products</p>
+                    </div>
+                </div>
+                <div class="skill-badges" id="databaseSkill" aria-label="Databases"></div>
+            </article>
+        </div>
+    </section>
+    <div class="section-bridge" aria-hidden="true"><span></span></div>
     <section class="container experience-section" aria-labelledby="experience-title">
         <div class="experience-heading">
             <span class="experience-eyebrow">Career journey</span>
@@ -143,6 +198,7 @@
 
     </section>
 
+    <div class="section-bridge section-bridge-dark" aria-hidden="true"><span></span></div>
     <section class="github-stats" aria-labelledby="github-stats-title">
         <section class="github-stats-section">
             <div class="container">
@@ -192,6 +248,7 @@
             </div>
         </section>
     </section>
+    <div class="section-bridge section-bridge-dark" aria-hidden="true"><span></span></div>
     <section class="container blogs-section" aria-labelledby="blogs-title">
         <div class="blogs-heading">
             <span class="experience-eyebrow">Ideas &amp; insights</span>
@@ -262,10 +319,10 @@
     </footer>
 
     <!--Floating section  -->
-    <div class="floating-container">
-        <div class="floating-button">
+    <details class="floating-container">
+        <summary class="floating-button" aria-label="GitHub links">
             <img src="assets/images/github.png" class="rounded-circle" height="40" width="40" alt="GitHub">
-        </div>
+        </summary>
         <div class="element-container">
             <div class="float-element">
                 <a class="github-button" href="https://github.com/raj-rathod" data-size="large"
@@ -285,7 +342,7 @@
                     aria-label="Discuss raj-rathod/DSA-visualisation-in-angular on GitHub">Discuss</a>
             </div>
         </div>
-    </div>
+    </details>
 
 </body>
 
