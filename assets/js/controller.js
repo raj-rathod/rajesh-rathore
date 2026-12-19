@@ -1266,29 +1266,33 @@ canvas.addEventListener('mousemove', e => {
     updatePointerMoveData(pointer, posX, posY);
 });
 
+function getCanvasTouchPosition (touch) {
+    const bounds = canvas.getBoundingClientRect();
+    return {
+        x: scaleByPixelRatio(touch.clientX - bounds.left),
+        y: scaleByPixelRatio(touch.clientY - bounds.top)
+    };
+}
+
 canvas.addEventListener('touchstart', e => {
-    e.preventDefault();
     const touches = e.targetTouches;
     while (touches.length >= pointers.length)
         pointers.push(new PointerPrototype());
     for (let i = 0; i < touches.length; i++) {
-        let posX = scaleByPixelRatio(touches[i].pageX);
-        let posY = scaleByPixelRatio(touches[i].pageY);
-        updatePointerDownData(pointers[i + 1], touches[i].identifier, posX, posY);
+        const position = getCanvasTouchPosition(touches[i]);
+        updatePointerDownData(pointers[i + 1], touches[i].identifier, position.x, position.y);
     }
-});
+}, { passive: true });
 
 canvas.addEventListener('touchmove', e => {
-    e.preventDefault();
     const touches = e.targetTouches;
     for (let i = 0; i < touches.length; i++) {
         let pointer = pointers[i + 1];
         if (!pointer.down) continue;
-        let posX = scaleByPixelRatio(touches[i].pageX);
-        let posY = scaleByPixelRatio(touches[i].pageY);
-        updatePointerMoveData(pointer, posX, posY);
+        const position = getCanvasTouchPosition(touches[i]);
+        updatePointerMoveData(pointer, position.x, position.y);
     }
-}, false);
+}, { passive: true });
 
 window.addEventListener('touchend', e => {
     const touches = e.changedTouches;
