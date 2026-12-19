@@ -174,7 +174,6 @@ const renderSkillBadges = (elementId, data) => {
     .map(
       (skill) => `
         <img
-          class="mb-lg-2 mb-1 rounded me-1"
           src="${skill.src}"
           alt="${skill.alt}"
           loading="lazy"
