@@ -219,6 +219,7 @@ a {
   display: block;
   width: 100%;
   height: 100%;
+  touch-action: pan-y pinch-zoom;
 }
 
 canvas.webgl {
@@ -1229,7 +1230,7 @@ canvas.webgl {
 
 .blogs-section {
   margin-top: clamp(1.5rem, 3vw, 2.5rem);
-  margin-bottom: clamp(2.5rem, 5vw, 4rem);
+  margin-bottom: clamp(7rem, 12vw, 9rem);
 }
 
 .blogs-heading {
